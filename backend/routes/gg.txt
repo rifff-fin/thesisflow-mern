@@ -1,0 +1,22 @@
+# 1. Login as coordinator
+curl -X POST http://localhost:5000/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "coordinator@thesisflow.com",
+    "password": "admin123"
+  }'
+
+# 2. Copy the token from response
+
+# 3. Get all pending verification requests
+curl http://localhost:5000/api/verification/requests?status=pending \
+  -H "Authorization: Bearer YOUR_TOKEN_HERE"
+
+# 4. Approve each request
+curl -X PUT http://localhost:5000/api/verification/review/REQUEST_ID \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer YOUR_TOKEN_HERE" \
+  -d '{
+    "status": "approved",
+    "reviewNotes": "Approved for testing"
+  }'

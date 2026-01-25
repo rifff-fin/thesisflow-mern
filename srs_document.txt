@@ -1,0 +1,80 @@
+mongo atlas
+Username
+thesisFlow_db_user
+Password
+***REMOVED***    II  ***REMOVED***
+
+
+ Copy
+
+
+
+Software Requirements Specification (SRS) for ThesisFlow
+1. Introduction
+1.1 Project Overview
+
+ThesisFlow is a web-based full-stack application developed using the MERN stack (MongoDB, Express.js, React.js, Node.js). It is designed to function as a centralized digital platform for managing all thesis and internship-related activities for students, supervisors, and coordinators within BRAC University.
+
+
+1.2 Purpose
+The current process of forming thesis groups, finding supervisors, and tracking project progress is unstructured and scattered across various platforms such as Facebook or Discord. This fragmentation makes it difficult for students to locate supervisors or teammates and leads to informal, unauthentic communication.
+
+
+
+ThesisFlow aims to resolve these issues by streamlining student-supervisor matching, thesis progress tracking, documentation, and evaluation, while also providing a structured platform for internship management.
+
+1.3 Target Users
+
+Students: Users looking to find teammates, supervisors, or internships and manage their academic project progress.
+
+
+Supervisors: Faculty members who manage supervisees, evaluate reports, and schedule meetings.
+
+
+Coordinators: Administrators who oversee the entire thesis/internship process, verify participants, manage announcements, and maintain the repository.
+
+
+Companies (Optional): External entities that can post internship opportunities for students.
+
+Universal:
+1. Student, Supervisor, Co ordinator Separate Login and Dashboard
+2. Personalized Profile page (interest, skills, thesis accepting status)
+3. Topic- wise Search/ Filtering (student and supervisor)
+4. Category/ field wise display of number of ongoing thesis
+5. Communication: Thesis query system, In platform Messaging system
+6. Digital Certificates: Auto-generate Completion Certificates for successfully defended
+thesis (includes digital signature and verification QR)
+Student:
+7. Suggested Supervisor/ Student based on preference
+8. Wishlist:
+a. Add/ Remove button: Heart icon or “Save”button on supervisor card
+b. Wishlist limit
+c. Sorting
+d. Optional SUpervisor Insight - Supervisor can see how many students have
+wishlisted them (not who, only count)
+9. Send Thesis Request- Supervisor can accept/ Reject
+10. Send Group Forming Request- other students can accept / reject
+11. Role: Role assignment within group ( Team leader, writer, analyst, coder etc)
+12. Exceptional Case Approval: special permissions granted by Coordinator (e.g., late
+submission, group change, low cg request, involvement of chairperson)
+13. Document Submission Portal:
+a. - upload proposal, mid report, final report etc
+b. - supervisor can view comment and approve
+14. Defence Panel: Displays defence schedule, examiners and feedback once announced
+15. Trello- style Board: Each group member can manage personal tasks and team progress
+visually
+Supervisor:
+16. Semester- wise Slot management : Set number of students or teams they can supervise
+per semester
+17. Meeting Appointment Setup: Schedule one-to-one or group meetings with students\
+18. Evaluation & Feedback System: Grade and comment on proposals, mid and final
+reports , -Access all thesis documents submitted by assigned students, -Approve/reject
+student thesis or topic requests
+Co ordinator:
+19. Verification of student and supervisor
+20. Communication & Oversight:
+a. Announcement / Notice Board Updates (visible to all users)
+b. Thesis Procedure Guide: Step-by-step guide with downloadable forms and
+“Apply Now” buttons for each stage
+21. Thesis Repository / Digital Library: Archive and display completed or old research works
+(students wwill submit)
