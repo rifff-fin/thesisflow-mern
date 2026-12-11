@@ -3,7 +3,7 @@ curl -X POST http://localhost:5000/api/auth/login \
   -H "Content-Type: application/json" \
   -d '{
     "email": "coordinator@thesisflow.com",
-    "password": "admin123"
+    "password": "YOUR_COORDINATOR_PASSWORD"
   }'
 
 # 2. Copy the token from response

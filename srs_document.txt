@@ -1,14 +1,3 @@
-mongo atlas
-Username
-thesisFlow_db_user
-Password
-***REMOVED***    II  ***REMOVED***
-
-
- Copy
-
-
-
 Software Requirements Specification (SRS) for ThesisFlow
 1. Introduction
 1.1 Project Overview
